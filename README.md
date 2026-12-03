@@ -56,12 +56,11 @@
 
 ## 6. Ekran Görüntüleri
 
+### ML.NET Model Eğitimi ve Veri Seti Dağılımı
+![ML.NET Model Eğitimi](screenshots/mlnet_model_training.png)
+
 ### Tekli Görüntü Sınıflandırma ve Tüm Sınıf Olasılık Dağılımı
 ![Tekli Görüntü Tahmini](screenshots/mlnet_single_prediction.png)
-
-### Klasör Bazlı Toplu Tahmin ve Tahmin Geçmişi
-![Toplu Tahmin ve Sonuçlar](screenshots/mlnet_batch_and_export.png)
-
 ---
 
 ## 7. Bilinen Sınırlamalar / Geliştirme Notları
